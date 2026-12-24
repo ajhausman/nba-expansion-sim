@@ -39,4 +39,4 @@ Protections and drafts stay in the browser (a live room on the claude.ai copy sh
 
 ## Legal
 
-Not affiliated with the NBA or any team. Names are used descriptively. No league imagery, logos or photographs. MIT licence, see `LICENSE`.
+Not affiliated with the NBA or any team. Names are used descriptively. No league imagery, logos or photographs. Copyright 2026 ajhausman. All rights reserved, see `LICENSE`.
