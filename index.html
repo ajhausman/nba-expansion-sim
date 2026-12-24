@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NBA Expansion Draft Simulator - Las Vegas and Seattle</title><meta name="description" content="Simulate the NBA expansion draft for Las Vegas and Seattle."><style>:root{--bg:#0f1115;--card:#171a21;--line:#262b36;--ink:#e8eaf0;--dim:#9aa3b2;--accent:#4da3ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:30px 18px 80px}h1{font-size:30px;margin:0 0 6px;letter-spacing:-.02em}h2{font-size:21px;margin:30px 0 8px}
+p,li{color:#d6dbe4}.dim{color:var(--dim)}a{color:var(--accent)}code{background:#1d2129;padding:1px 5px;border-radius:4px;font-size:13.5px}
+.banner{background:#1c1408;border:1px solid #4a3a12;border-left:3px solid #c99a2e;padding:12px 15px;border-radius:8px;margin:16px 0;font-size:14px;color:#e8d9b8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:20px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:11px;padding:16px 18px;text-decoration:none;color:var(--ink);display:block}
+.card:hover{border-color:var(--accent)}.card b{font-size:18px;display:block;margin-bottom:4px}.card span{color:var(--dim);font-size:14px}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}th{text-align:left;color:var(--dim);font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;padding:6px 8px;border-bottom:1px solid var(--line)}
+td{padding:6px 8px;border-bottom:1px solid #1e222b;vertical-align:top}footer{color:var(--dim);font-size:13px;margin-top:40px;padding-top:14px;border-top:1px solid var(--line)}</style></head><body><div class="wrap">
+<h1>NBA Expansion Draft Simulator</h1><p class="dim">Las Vegas and Seattle. Protect, reveal, then let the two new teams take turns.</p>
+<div class="banner"><b>These are assumptions, not rules.</b> As of December 2026 the NBA has not published expansion draft rules or formally
+approved either team. Every rule here is a switch you can change. Tiers rate each player's current level.</div>
+<div class="cards"><a class="card" href="board-2029.html"><b>June 2029 draft</b><span>The reported plan: both teams start in 2029-30.</span></a><a class="card" href="board-2028.html"><b>June 2028 draft (scenario)</b><span>One year sooner than reported.</span></a><a class="card" href="board-2027.html"><b>June 2027 draft (scenario)</b><span>Two years sooner than reported. Closest to today's contracts.</span></a><a class="card" href="detroit-boston.html"><b>Pistons and Celtics</b><span>What the model expects Detroit and Boston to protect and lose.</span></a><a class="card" href="how-it-works.html"><b>How it works</b><span>The rules this board assumes, where the numbers come from, and what it can't know.</span></a></div>
+<h2>Three ways to play</h2><ul><li><b>Solo.</b> You protect all 30 teams and draft for both Las Vegas and Seattle.</li>
+<li><b>Two people.</b> The teams are split for a blind protection round, then one of you drafts Las Vegas and the other Seattle. Share one screen, or play live on two devices from the claude.ai copy of the board.</li>
+<li><b>Group vote.</b> Everyone plays solo on their own copy and exports their protections. One person collects the codes, and the group votes team by team on the final protections. Then everyone drafts from the agreed pool and you vote again on the draft, with each expansion team held to exactly 14 players.</li></ul>
+<h2>Running a session</h2><ol><li><b>Set up.</b> Pick a mode, add everyone playing, split the 30 teams, and choose who drafts Las Vegas and Seattle.</li>
+<li><b>Protect, blind.</b> Each person sees only their own teams. Hand the laptop round, or work separately and merge exported codes.</li>
+<li><b>Reveal.</b> All protection lists at once.</li><li><b>Draft.</b> Las Vegas and Seattle alternate, 14 picks each. A team that loses a player is off the board for both.</li>
+<li><b>Export.</b> Nothing saves automatically. Copy the code or the share link.</li></ol>
+<h2>Privacy</h2><p>Pages load Cloudflare Web Analytics, a cookieless visitor counter. Your protections and drafts stay in your browser and are never sent anywhere, except in a live room on the claude.ai copy, which shares the game with the people in that room.</p><footer>Not affiliated with the NBA or any team. Team and player names are used descriptively; no league imagery or logos. MIT licence. Built 2026-12-24.</footer></div>
+<!-- Cloudflare Web Analytics - cookieless, no fingerprinting. Set the token with: python3 set_analytics.py <token> -->
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "CLOUDFLARE_TOKEN_HERE"}'></script>
+</body></html>
